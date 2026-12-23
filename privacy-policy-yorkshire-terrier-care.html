@@ -106,7 +106,7 @@
 
 <div class="container">
 
-  <span class="badge">Effective Date: December 19, 2026 &nbsp;|&nbsp; Last Updated: December 19, 2026</span>
+  <span class="badge">Effective Date: December 19, 2026 &nbsp;|&nbsp; Last Updated: December 23, 2026</span>
 
   <div class="disclaimer-box">
     <strong>Veterinary Disclaimer:</strong>
@@ -121,7 +121,7 @@
   <ul>
     <li><strong>Zero Selling of Personal Data:</strong> We never sell, rent, or trade your personal data to any third party.</li>
     <li><strong>Local-First Pet Data:</strong> Pet names, weights, vaccine logs, reminders, notes, and photos remain in the App's private storage on your device. We do not operate a database that stores your pet records.</li>
-    <li><strong>Connection Security:</strong> Network requests to Google AdMob, Google Play Billing, our purchase verification endpoint (Cloudflare Workers), Google Drive, and Dropbox use encrypted HTTPS connections.</li>
+    <li><strong>Connection Security:</strong> Network requests to Google AdMob, Google Play Billing, our purchase verification endpoint (Cloudflare Workers), MET Norway weather forecasts, Google Drive, and Dropbox use encrypted HTTPS connections.</li>
   </ul>
 
   <h2>3. Information Processed</h2>
@@ -152,11 +152,14 @@
   </div>
 
   <h3>3.4. Optional Cloud Backup (Premium)</h3>
-  <p>If you are a Premium user and explicitly enable backup or sync, the App connects directly to your own <strong>Google Drive</strong> (<code>drive.appdata</code> scope) or <strong>Dropbox</strong> account to upload and restore your backup archive. We do not have access to your cloud account credentials or files.</p>
+  <p>If you are a Premium user and explicitly enable backup or sync, the App connects directly to your own <strong>Google Drive</strong> (<code>drive.appdata</code> and <code>drive.file</code> scopes) or <strong>Dropbox</strong> account to upload and restore your backup archive. We do not have access to your cloud account credentials or files.</p>
+
+  <h3>3.5. Walk Weather Forecast (City-Based, No GPS)</h3>
+  <p>If you use the optional walk weather feature and select a city from the built-in offline city list, the App sends only that city's approximate latitude and longitude coordinates over HTTPS to the <strong>MET Norway Locationforecast API</strong> (<code>api.met.no</code>) to retrieve weather conditions. The App does not request GPS or device location permissions.</p>
 
   <h2>4. How We Use the Information</h2>
   <ul>
-    <li>To provide local pet care tracking, reminders, calculations, and PDF reports.</li>
+    <li>To provide local pet care tracking, reminders, calculations, PDF reports, and optional city-based walk weather forecasts.</li>
     <li>To display ads in the free tier and honor your consent preferences.</li>
     <li>To validate and restore your Google Play Premium entitlement and prevent fraud.</li>
     <li>To respond to support or privacy inquiries when you email us.</li>
@@ -167,6 +170,7 @@
     <li><strong>Google LLC:</strong> Google Play Billing, Google AdMob, Google UMP, and optional Google Drive backup (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>).</li>
     <li><strong>Cloudflare, Inc.:</strong> Serverless HTTPS endpoint used solely for Google Play receipt verification (<a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare Privacy Policy</a>).</li>
     <li><strong>Dropbox, Inc.:</strong> Optional user-initiated cloud backup (<a href="https://www.dropbox.com/privacy" target="_blank" rel="noopener">Dropbox Privacy Policy</a>).</li>
+    <li><strong>MET Norway (Norwegian Meteorological Institute):</strong> Optional city-based walk weather forecast API (<a href="https://www.met.no/en/About-us/privacy" target="_blank" rel="noopener">MET Norway Privacy Policy</a>).</li>
   </ul>
 
   <h2>6. Data Retention and Deletion</h2>
